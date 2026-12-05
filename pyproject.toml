@@ -90,19 +90,19 @@ dev = [
 ]
 
 doc = [
-  "zensical==0.1.3",
+  "zensical==0.1.4",
   "mkdocstrings[python]==1.0.8",
 ]
 
 release = [
-  "commitizen==4.20.0",
+  "commitizen==4.20.1",
 ]
 
 [dependency-groups]
 tooling = [
-  "uv==0.13.9",
-  "tox==4.67.16",
-  "tox-uv-bare==1.37.9",
+  "uv==0.13.10",
+  "tox==4.67.17",
+  "tox-uv-bare==1.37.10",
 ]
 
 [project.urls]
