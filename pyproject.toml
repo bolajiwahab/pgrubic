@@ -62,9 +62,9 @@ dependencies = [
   "click==8.5.1",
   "rich==15.0.0",
   "pydantic==2.14.4",
-  "deepmerge==4.0.0",
+  "deepmerge==4.0.1",
   "gitpython==3.2.1",
-  "msgspec==0.22.0",
+  "msgspec==0.23.0",
 ]
 
 [project.optional-dependencies]
