@@ -49,10 +49,10 @@ jobs:
           persist-credentials: false
 
       - name: Set up uv and Python
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e  # v10.4.1
         with:
           python-version: ${{ matrix.python-version }}
-          version: 0.13.9
+          version: 0.13.12
 
       - name: Run tests
         run: uv run --locked --no-build --only-group tooling tox -e ${{ matrix.tox-env }}
@@ -84,9 +84,9 @@ jobs:
           persist-credentials: false
 
       - name: Set up uv and Python
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e  # v10.4.1
         with:
-          version: 0.13.9
+          version: 0.13.12
 
       - name: Run ${{ matrix.job }}
         run: uv run --locked --no-build --only-group tooling tox -e ${{ matrix.job }}
@@ -137,9 +137,9 @@ jobs:
           persist-credentials: false
 
       - name: Set up uv and Python
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e  # v10.4.1
         with:
-          version: 0.13.9
+          version: 0.13.12
 
       - name: Run coverage
         run: uv run --locked --no-build --only-group tooling tox -e coverage
