@@ -80,7 +80,7 @@ dev = [
   "yamllint==1.38.0",
   "conventional-pre-commit==4.5.0",
   "pytest==9.2.0",
-  "coverage==7.17.5",
+  "coverage==7.18.0",
   "types-pyyaml==6.0.12.20261122",
   "types-toml==0.10.8.20260518",
   "types-colorama==0.4.15.20260508",
@@ -90,7 +90,7 @@ dev = [
 ]
 
 doc = [
-  "zensical==0.1.4",
+  "zensical==0.1.5",
   "mkdocstrings[python]==1.0.8",
 ]
 
@@ -100,9 +100,9 @@ release = [
 
 [dependency-groups]
 tooling = [
-  "uv==0.13.10",
-  "tox==4.67.17",
-  "tox-uv-bare==1.37.10",
+  "uv==0.13.13",
+  "tox==4.67.20",
+  "tox-uv-bare==1.37.11",
 ]
 
 [project.urls]
