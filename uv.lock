@@ -302,7 +302,7 @@ wheels = [
 
 [[package]]
 name = "commitizen"
-version = "4.20.2"
+version = "4.20.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "argcomplete" },
@@ -318,9 +318,9 @@ dependencies = [
     { name = "termcolor" },
     { name = "tomlkit" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1f/dc/3fd39082d6a4a20d22123e4fb7203078b2abbcad2c60de1b7b45f492037f/commitizen-4.20.2.tar.gz", hash = "sha256:38b63b358ca530354324e5fc2298b50e853b05cc8cd5766b29ae347edbbee8f1", size = 74273, upload-time = "2026-12-19T12:48:22.974Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/94/4a/0e8afb78ef3ad484470170d0b6c4101da822c8219cceeb685e496da827e3/commitizen-4.20.6.tar.gz", hash = "sha256:a1870eb4354ae8bce445e47dfb845be298696a766380e1b635f91c61ca0b03d7", size = 74596, upload-time = "2026-12-21T07:33:42.004Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5b/24/4bf15ab4bf3e5661e6c3a4633b1e258c8489c133526090bbbffaa69aff76/commitizen-4.20.2-py3-none-any.whl", hash = "sha256:ad53e187c2188a0f44372cd07f4108aab6bc63fff7c143bc85adab94d06fbf64", size = 92545, upload-time = "2026-12-19T12:48:21.485Z" },
+    { url = "https://files.pythonhosted.org/packages/e3/58/2482521336676c91d1844a31475a0300650685a62275bed9682a5792ed11/commitizen-4.20.6-py3-none-any.whl", hash = "sha256:592e42129a37fc6439f3f4cbf2cfd11657a39b7a9be9d2477ba849df37b167a6", size = 92841, upload-time = "2026-12-21T07:33:40.529Z" },
 ]
 
 [[package]]
@@ -1246,7 +1246,7 @@ requires-dist = [
     { name = "case-converter", specifier = "==1.2.0" },
     { name = "click", specifier = "==8.5.1" },
     { name = "colorama", specifier = "==0.4.6" },
-    { name = "commitizen", marker = "extra == 'release'", specifier = "==4.20.2" },
+    { name = "commitizen", marker = "extra == 'release'", specifier = "==4.20.6" },
     { name = "conventional-pre-commit", marker = "extra == 'dev'", specifier = "==4.5.0" },
     { name = "coverage", marker = "extra == 'dev'", specifier = "==7.18.0" },
     { name = "deepmerge", specifier = "==4.0.1" },
@@ -1267,7 +1267,7 @@ requires-dist = [
     { name = "toml", specifier = "==0.10.2" },
     { name = "types-click", marker = "extra == 'dev'", specifier = "==7.1.8" },
     { name = "types-colorama", marker = "extra == 'dev'", specifier = "==0.4.15.20261216" },
-    { name = "types-pyyaml", marker = "extra == 'dev'", specifier = "==6.0.12.20261217" },
+    { name = "types-pyyaml", marker = "extra == 'dev'", specifier = "==6.0.12.20261220" },
     { name = "types-toml", marker = "extra == 'dev'", specifier = "==0.10.8.20260518" },
     { name = "yamllint", marker = "extra == 'dev'", specifier = "==1.38.0" },
     { name = "zensical", marker = "extra == 'doc'", specifier = "==0.1.7" },
@@ -1884,11 +1884,11 @@ wheels = [
 
 [[package]]
 name = "types-pyyaml"
-version = "6.0.12.20261217"
+version = "6.0.12.20261220"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/9a/37/1e224390143c8abdfba444586e5f393b237aea10ae2811316d02ee108b7d/types_pyyaml-6.0.12.20261217.tar.gz", hash = "sha256:34474947c7dde601b2afef65857add97b9abd5a3f22b84b57202aa5449db892f", size = 19390, upload-time = "2026-12-17T07:51:55.656Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a8/15/2448ba21f33c8a1b1eef7fdc2626dee3064bf46c0d285def28b110db4b8e/types_pyyaml-6.0.12.20261220.tar.gz", hash = "sha256:3b04312cb013424b07765f8ab386cd26b5e2b7f22026afe2ea74e3992726067e", size = 19436, upload-time = "2026-12-20T07:17:30.204Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/94/59/bbfe6fc3205ac9bdd33ccf4814ad076e756aedd603bb9bf3454db4c32cfe/types_pyyaml-6.0.12.20261217-py3-none-any.whl", hash = "sha256:046572601c2bbc19561b8dbc9f9c1fdc3e8c560230f9b36f10c1dcc00e50731d", size = 21488, upload-time = "2026-12-17T07:51:54.898Z" },
+    { url = "https://files.pythonhosted.org/packages/36/78/3c3a46c49bddee9391e86f327088e5a052f188d47f92b5e1b91a7f82ab3f/types_pyyaml-6.0.12.20261220-py3-none-any.whl", hash = "sha256:d64bf06d1c034cfbf3c9abebefdb3df3432511e21703a2225322b1d7f973feee", size = 21498, upload-time = "2026-12-20T07:17:29.359Z" },
 ]
 
 [[package]]

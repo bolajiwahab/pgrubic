@@ -81,7 +81,7 @@ dev = [
   "conventional-pre-commit==4.5.0",
   "pytest==9.2.0",
   "coverage==7.18.0",
-  "types-pyyaml==6.0.12.20261217",
+  "types-pyyaml==6.0.12.20261220",
   "types-toml==0.10.8.20260518",
   "types-colorama==0.4.15.20261216",
   "types-click==7.1.8",
@@ -95,7 +95,7 @@ doc = [
 ]
 
 release = [
-  "commitizen==4.20.2",
+  "commitizen==4.20.6",
 ]
 
 [dependency-groups]
