@@ -60,7 +60,7 @@ repos:
       - id: hadolint
         name: Lint Dockerfiles
         entry: >-
-          ghcr.io/hadolint/hadolint:v2.15.1@sha256:32dac94127fd60b7b7e3fbfc65e1383b9b5e25c9bfd7b8536de7a539fe68a12d
+          ghcr.io/hadolint/hadolint:v2.20.0@sha256:7e7f666cce0dbb21a0e4b0fea3de46ad2bb721202c45ec6653412292fce94d42
           hadolint
         language: docker_image
         stages: [pre-commit]
