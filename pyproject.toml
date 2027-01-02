@@ -81,8 +81,8 @@ dev = [
   "conventional-pre-commit==4.5.0",
   "pytest==9.2.0",
   "coverage==7.18.0",
-  "types-pyyaml==6.0.12.20261217",
-  "types-toml==0.10.8.20260518",
+  "types-pyyaml==6.0.12.20261226",
+  "types-toml==0.10.8.20261226",
   "types-colorama==0.4.15.20261216",
   "types-click==7.1.8",
   "zizmor==1.33.1",
@@ -90,12 +90,12 @@ dev = [
 ]
 
 doc = [
-  "zensical==0.1.7",
+  "zensical==0.1.8",
   "mkdocstrings[python]==1.0.8",
 ]
 
 release = [
-  "commitizen==4.20.2",
+  "commitizen==4.21.1",
 ]
 
 [dependency-groups]
